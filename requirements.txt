@@ -1,0 +1,6 @@
+pandas==2.1.1
+streamlit==1.27.0
+seaborn==0.13.0
+langchain==0.0.305
+langchain-google-genai==0.0.2
+python-dotenv==1.0.0
